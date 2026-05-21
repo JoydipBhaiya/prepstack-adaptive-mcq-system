@@ -1,0 +1,148 @@
+{
+    "session_id": 1,
+    "selected_sections": "5,8",
+    "score": 7,
+    "total_questions": 10,
+    "questions": [
+        {
+            "section_id": 5,
+            "question": "In what year did Calvache-Renstr\u00f6m commission into the Chilean Army?",
+            "options": [
+                "2008",
+                "2009",
+                "2010",
+                "2011"
+            ],
+            "correct_answer": "2009",
+            "user_answer": "2009",
+            "is_correct": true,
+            "topic": "Section 5"
+        },
+        {
+            "section_id": 5,
+            "question": "What was Calvache-Renstr\u00f6m's rank at discharge from the Chilean Army?",
+            "options": [
+                "Lieutenant",
+                "Captain",
+                "Major",
+                "Colonel"
+            ],
+            "correct_answer": "Captain",
+            "user_answer": "Captain",
+            "is_correct": true,
+            "topic": "Section 5"
+        },
+        {
+            "section_id": 5,
+            "question": "Where was Calvache-Renstr\u00f6m's first posting as a line officer?",
+            "options": [
+                "Regimiento de Infanter\u00eda Reforzado No. 24",
+                "Regimiento de Infanter\u00eda Reforzado No. 23",
+                "Brigada de Operaciones Especiales",
+                "CEM R\u00edo Blanco"
+            ],
+            "correct_answer": "Regimiento de Infanter\u00eda Reforzado No. 23",
+            "user_answer": "Regimiento de Infanter\u00eda Reforzado No. 23",
+            "is_correct": true,
+            "topic": "Section 5"
+        },
+        {
+            "section_id": 5,
+            "question": "What was Calvache-Renstr\u00f6m's primary specialty as a senior instructor at CEM R\u00edo Blanco?",
+            "options": [
+                "Rope-rescue and high-altitude assault",
+                "Ice-traverse and mountain-detachment",
+                "Rope-rescue, ice-traverse, and high-altitude assault",
+                "Mountain-detachment and high-altitude assault"
+            ],
+            "correct_answer": "Rope-rescue, ice-traverse, and high-altitude assault",
+            "user_answer": "Rope-rescue, ice-traverse, and high-altitude assault",
+            "is_correct": true,
+            "topic": "Section 5"
+        },
+        {
+            "section_id": 5,
+            "question": "How many named cross-border deployments did Calvache-Renstr\u00f6m participate in under the OEA-MAR framework?",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct_answer": "3",
+            "user_answer": "2",
+            "is_correct": false,
+            "topic": "Section 5"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in Spanish",
+            "options": [
+                "Fluent",
+                "Native",
+                "Conversational",
+                "Working"
+            ],
+            "correct_answer": "Native",
+            "user_answer": "Conversational",
+            "is_correct": false,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the primary use of French",
+            "options": [
+                "All operational",
+                "Family correspondence, Quebec liaison",
+                "PAMC official channels",
+                "Southern Chilean operations"
+            ],
+            "correct_answer": "Family correspondence, Quebec liaison",
+            "user_answer": "Family correspondence, Quebec liaison",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in English",
+            "options": [
+                "Native",
+                "Fluent",
+                "Working",
+                "Comprehension only"
+            ],
+            "correct_answer": "Fluent",
+            "user_answer": "Fluent",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in Portuguese",
+            "options": [
+                "Native",
+                "Fluent",
+                "Working",
+                "Comprehension only"
+            ],
+            "correct_answer": "Comprehension only",
+            "user_answer": "Comprehension only",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the primary use of Mapudungun",
+            "options": [
+                "All operational",
+                "Southern Chilean operations",
+                "Altiplano operations",
+                "Brazilian liaison"
+            ],
+            "correct_answer": "Southern Chilean operations",
+            "user_answer": "All operational",
+            "is_correct": false,
+            "topic": "Section 8"
+        }
+    ]
+}

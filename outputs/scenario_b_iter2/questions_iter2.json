@@ -1,0 +1,212 @@
+[
+    {
+        "section_id": 6,
+        "question": "What is the height of the subject?",
+        "options": [
+            "1.60 m",
+            "1.68 m",
+            "1.70 m",
+            "1.75 m"
+        ],
+        "correct_answer": "1.68 m",
+        "user_answer": "1.68 m",
+        "is_correct": true,
+        "topic": "Section 6"
+    },
+    {
+        "section_id": 6,
+        "question": "What is the subject's weight in operational mode?",
+        "options": [
+            "69 kg",
+            "71 kg",
+            "75 kg",
+            "80 kg"
+        ],
+        "correct_answer": "71 kg",
+        "user_answer": "71 kg",
+        "is_correct": true,
+        "topic": "Section 6"
+    },
+    {
+        "section_id": 6,
+        "question": "What is the subject's hair color?",
+        "options": [
+            "Blonde",
+            "Brown",
+            "Dark Brown",
+            "Red"
+        ],
+        "correct_answer": "Dark Brown",
+        "user_answer": "Dark Brown",
+        "is_correct": true,
+        "topic": "Section 6"
+    },
+    {
+        "section_id": 6,
+        "question": "What is the subject's eye color?",
+        "options": [
+            "Blue",
+            "Hazel-green",
+            "Brown",
+            "Gray"
+        ],
+        "correct_answer": "Hazel-green",
+        "user_answer": "Hazel-green",
+        "is_correct": true,
+        "topic": "Section 6"
+    },
+    {
+        "section_id": 6,
+        "question": "What is the subject's skin tone?",
+        "options": [
+            "Fair",
+            "Olive",
+            "Dark",
+            "Pale"
+        ],
+        "correct_answer": "Olive",
+        "user_answer": "Olive",
+        "is_correct": true,
+        "topic": "Section 6"
+    },
+    {
+        "section_id": 8,
+        "question": "What is the level of proficiency in Spanish",
+        "options": [
+            "Fluent",
+            "Native",
+            "Conversational",
+            "Working"
+        ],
+        "correct_answer": "Native",
+        "user_answer": "Native",
+        "is_correct": true,
+        "topic": "Section 8"
+    },
+    {
+        "section_id": 8,
+        "question": "What is the operational use of French",
+        "options": [
+            "All operational",
+            "Family correspondence, Quebec liaison",
+            "PAMC official channels",
+            "Southern Chilean operations"
+        ],
+        "correct_answer": "Family correspondence, Quebec liaison",
+        "user_answer": "Family correspondence, Quebec liaison",
+        "is_correct": true,
+        "topic": "Section 8"
+    },
+    {
+        "section_id": 8,
+        "question": "What is the level of proficiency in English",
+        "options": [
+            "Native",
+            "Fluent",
+            "Working",
+            "Comprehension only"
+        ],
+        "correct_answer": "Fluent",
+        "user_answer": "Fluent",
+        "is_correct": true,
+        "topic": "Section 8"
+    },
+    {
+        "section_id": 8,
+        "question": "What is the operational use of Mapudungun",
+        "options": [
+            "Altiplano operations",
+            "Southern Chilean operations",
+            "Brazilian liaison, occasional",
+            "PAMC official channels"
+        ],
+        "correct_answer": "Southern Chilean operations",
+        "user_answer": "Southern Chilean operations",
+        "is_correct": true,
+        "topic": "Section 8"
+    },
+    {
+        "section_id": 8,
+        "question": "What is the level of proficiency in Portuguese",
+        "options": [
+            "Fluent",
+            "Native",
+            "Working",
+            "Comprehension only"
+        ],
+        "correct_answer": "Comprehension only",
+        "user_answer": "Comprehension only",
+        "is_correct": true,
+        "topic": "Section 8"
+    },
+    {
+        "section_id": 9,
+        "question": "What is the occupation of Dr. Catalina Renstr\u00f6m-Verdugo?",
+        "options": [
+            "Vineyard manager",
+            "Pediatric oncologist",
+            "Civilian liaison",
+            "Asset manager"
+        ],
+        "correct_answer": "Pediatric oncologist",
+        "user_answer": "Pediatric oncologist",
+        "is_correct": true,
+        "topic": "Section 9"
+    },
+    {
+        "section_id": 9,
+        "question": "What is the name of the asset's only surviving sibling?",
+        "options": [
+            "Mauricio Calvache-Renstr\u00f6m",
+            "Catalina Renstr\u00f6m-Verdugo",
+            "Mauricio Verdugo",
+            "Catalina Calvache"
+        ],
+        "correct_answer": "Mauricio Calvache-Renstr\u00f6m",
+        "user_answer": "Mauricio Calvache-Renstr\u00f6m",
+        "is_correct": true,
+        "topic": "Section 9"
+    },
+    {
+        "section_id": 9,
+        "question": "What is the clearance level of Dr. Renstr\u00f6m-Verdugo?",
+        "options": [
+            "PAMC Civilian Liaison Clearance Level 1",
+            "PAMC Civilian Liaison Clearance Level 2",
+            "PAMC Civilian Liaison Clearance Level 3",
+            "PAMC Civilian Liaison Clearance Level 4"
+        ],
+        "correct_answer": "PAMC Civilian Liaison Clearance Level 3",
+        "user_answer": "PAMC Civilian Liaison Clearance Level 3",
+        "is_correct": true,
+        "topic": "Section 9"
+    },
+    {
+        "section_id": 9,
+        "question": "Where does Mauricio Calvache-Renstr\u00f6m work?",
+        "options": [
+            "Cl\u00ednica Las Condes, Santiago",
+            "Valpara\u00edso",
+            "Maipo Valley",
+            "Santiago"
+        ],
+        "correct_answer": "Maipo Valley",
+        "user_answer": "Maipo Valley",
+        "is_correct": true,
+        "topic": "Section 9"
+    },
+    {
+        "section_id": 9,
+        "question": "When did the asset get married to Dr. Catalina Renstr\u00f6m-Verdugo?",
+        "options": [
+            "4 November 2022",
+            "4 November 2023",
+            "12 January 2024",
+            "4 November 2024"
+        ],
+        "correct_answer": "4 November 2023",
+        "user_answer": "4 November 2023",
+        "is_correct": true,
+        "topic": "Section 9"
+    }
+]

@@ -1,0 +1,148 @@
+{
+    "session_id": 3,
+    "selected_sections": "8",
+    "score": 6,
+    "total_questions": 10,
+    "questions": [
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in Spanish",
+            "options": [
+                "Fluent",
+                "Native",
+                "Conversational",
+                "Working"
+            ],
+            "correct_answer": "Native",
+            "user_answer": "Native",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "In which operations is Mapudungun used",
+            "options": [
+                "Altiplano operations",
+                "Quebec liaison",
+                "PAMC official channels",
+                "Southern Chilean operations"
+            ],
+            "correct_answer": "Southern Chilean operations",
+            "user_answer": "Southern Chilean operations",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in French",
+            "options": [
+                "Native",
+                "Fluent",
+                "Conversational",
+                "Comprehension only"
+            ],
+            "correct_answer": "Fluent",
+            "user_answer": "Conversational",
+            "is_correct": false,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "In which channels is English used",
+            "options": [
+                "Family correspondence",
+                "PAMC official channels",
+                "Brazilian liaison",
+                "Quebec liaison"
+            ],
+            "correct_answer": "PAMC official channels",
+            "user_answer": "PAMC official channels",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in Portuguese",
+            "options": [
+                "Native",
+                "Fluent",
+                "Conversational",
+                "Comprehension only"
+            ],
+            "correct_answer": "Comprehension only",
+            "user_answer": "Comprehension only",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "In which operations is Aymara used",
+            "options": [
+                "Altiplano operations",
+                "Southern Chilean operations",
+                "Quebec liaison",
+                "PAMC official channels"
+            ],
+            "correct_answer": "Altiplano operations",
+            "user_answer": "Quebec liaison",
+            "is_correct": false,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in Mapudungun",
+            "options": [
+                "Native",
+                "Fluent",
+                "Conversational",
+                "Working"
+            ],
+            "correct_answer": "Working",
+            "user_answer": "Working",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "In which context is French used",
+            "options": [
+                "Family correspondence, Quebec liaison",
+                "PAMC official channels",
+                "Southern Chilean operations",
+                "Altiplano operations"
+            ],
+            "correct_answer": "Family correspondence, Quebec liaison",
+            "user_answer": "Family correspondence, Quebec liaison",
+            "is_correct": true,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "What is the level of proficiency in Aymara",
+            "options": [
+                "Native",
+                "Fluent",
+                "Conversational",
+                "Working"
+            ],
+            "correct_answer": "Conversational",
+            "user_answer": "Native",
+            "is_correct": false,
+            "topic": "Section 8"
+        },
+        {
+            "section_id": 8,
+            "question": "In which context is Portuguese used",
+            "options": [
+                "Brazilian liaison, occasional",
+                "PAMC official channels",
+                "Quebec liaison",
+                "Altiplano operations"
+            ],
+            "correct_answer": "Brazilian liaison, occasional",
+            "user_answer": "Altiplano operations",
+            "is_correct": false,
+            "topic": "Section 8"
+        }
+    ]
+}
